@@ -14,12 +14,8 @@ Life is short, better leave something useful for others.
 - 🔭 I'm currently studying some stuff about differential equations.
 - 🌱 I'm currently learning <a href="https://julialang.org">
   <img src="https://raw.githubusercontent.com/JuliaLang/julia-logo-graphics/b5551ca7946b4a25746c045c15fbb8806610f8d0/images/julia-logo-color.svg" width="24" />
-  </a> and
-  <a href="https://www.mono-project.com">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Mono_Project_Logo.svg" width="24" />
-  </a>
-  /
-  <a href="https://docs.microsoft.com/de-de/dotnet/csharp">
+  </a> /
+  <a href="https://learn.microsoft.com/dotnet/csharp">
   <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/C_Sharp_wordmark.svg" width="24" />
   </a>.
 - 👯 I'm looking to collaborate on [proofofconcept](https://github.com/allofphysicsgraph/proofofconcept)
@@ -78,7 +74,9 @@ Life is short, better leave something useful for others.
 <a href="https://en.wikipedia.org/wiki/The_C_Programming_Language">
 <img src="https://cdn.jsdelivr.net/gh/xmuli/xmuliPic@pic/2020/c%20(3).svg" width="24" />
 </a>
+<a href="https://isocpp.org">
 <img src="https://cdn.jsdelivr.net/gh/xmuli/xmuliPic@pic/2020/icons8-c++.svg" width="24" />
+</a>
 <a href="https://www.python.org">
 <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" width="24" />
 </a>
